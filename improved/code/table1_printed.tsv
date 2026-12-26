@@ -1,0 +1,14 @@
+variable	series	printed_mean	printed_sd
+gini	Gini index	37.50	8.56
+dy1	Mean income, 1st decile	7457	6283
+dy5	Mean income, 5th decile	21915	16216
+dy10	Mean income, 10th decile	75624	47234
+dp1	Income share, 1st decile	2.34	0.86
+dp5	Income share, 5th decile	7.28	1.07
+dp10	Income share, 10th decile	29.05	6.70
+ai	AI investment per head	5.10	13.67
+to	Trade openness	97.07	66.31
+cg	Government consumption share	0.19	0.06
+ed	Education index	0.76	0.13
+cr	Bank credit	70.46	44.56
+fdi	Foreign direct investment	5.98	12.77

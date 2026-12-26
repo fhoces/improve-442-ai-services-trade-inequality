@@ -1,0 +1,13 @@
+choice	option taken	place in the paper	variant
+Gini series	`gini`, estimated from percentiles	page 27 names the companion only; range printed in Table 1	V6
+Sample	86 countries of Table A3, 2010 to 2019: 744 rows, not 701	pages 12 and 15 (ten years), Table A3	V3, V4, V8
+Interpolation of the Gini	linear, only between two observed years	page 27	V5
+Interpolation of the controls	linear, 1990 to 2020, carried flat at both ends	page 27; Canada has no credit figure after 2008	not varied
+AI series	AI Index 2019 public table, private investment, 2009 to 2019, no deflator	page 12 and 27 name the vendors	not varied
+Window of the AI sum	years t-4 to t; years before 2009 count as zero	page 14, "in the previous 5 years"	V1, V8
+No entry in the AI table	zero	Table 1, minimum 0	not varied
+Extreme values	not cut	no cut stated; Table 1 suggests one	V2, V3
+Edition of the World Bank data	archived edition of December 2021	not stated	V7
+Education index	Human Development Report 2021/22, mean of expected years/18 (at most 1) and mean years/15	page 27	not varied
+Standard errors	clustered by year, finite-sample factor, t with 9 degrees of freedom	footnote 13 gives the clustering only	not varied
+Country-years with two rows in WIID	first value that is not missing (China 1990, 1998; South Africa 1993, 1996, 2001, 2005)	not stated	not varied

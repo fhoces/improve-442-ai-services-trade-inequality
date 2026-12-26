@@ -1,0 +1,43 @@
+Fri Dec 25 18:28:12 PST 2026
+FROZEN CHOICES, STUDY 442. No regression, correlation or plot of inequality on AI investment has been computed.
+
+MAIN NUMBER. Table 2, column (I), page 16 of the working paper: 0.0005 (s.e. 0.0002, two stars), 701 observations, 86 countries, R-squared 0.9806.
+
+EQUATION (page 14). ln(Gini)_it = g*AI_it + b1 ln(H) + b2 ln(CREDIT) + b3 TO + b4 CSGH + b5 FDI + country effects + year effects. Ordinary least squares, no weights.
+Standard errors clustered by year (10 clusters); factor (G/(G-1))*((N-1)/(N-K)), K = 6 slopes + 86 country effects, year effects not counted because they lie inside the clusters;
+p values from t with 9 degrees of freedom. The paper states only the clustering. (Paper: footnote 13 and note of Table 2.)
+
+INPUTS
+- Gini: WIID companion, wiidcountry, 31 May 2021, variable `gini` (estimated from percentiles). Chosen before estimation: its smallest and largest values in the sample are 15.16 and 72.88,
+  as printed in Table 1; the other variable, `gini_std`, has 73.32. Four country-years with two rows (China 1990, 1998; South Africa 1993, 1996, 2001, 2005): first value that is not missing, by variable.
+- AI: AI Index 2019 public folder, sheet 4.2.2, private AI investment by country, 2009 to 2019, dollars of the year as listed. No deflator (none stated).
+- Trade NE.TRD.GNFS.ZS, bank credit FD.AST.PRVT.GD.ZS, foreign investment BX.KLT.DINV.WD.GD.ZS, population SP.POP.TOTL: World Bank, archived edition of December 2021 (the paper names none). Today's edition has no
+  trade figures for Jamaica, Jordan and Nigeria, which are among the 86 countries.
+- Government consumption csh_g: Penn World Table 10.01. Education index: UN, Human Development Report 2021/22, mean of min(expected years/18, 1) and mean years/15.
+
+UNITS. AI in dollars per head; Gini 0 to 100 before the log; trade and foreign investment in percent of GDP; csh_g a share; natural logs.
+SAMPLE. The 86 countries of Table A3, 2010 to 2019. Linear interpolation by country on 1990 to 2020 (appendix A). Gini: only between two observed years. Controls: also carried flat before the first and
+  after the last observed year ("over the full period"); without that Canada, listed in Table A3, has no credit figure after 2008. This gives 744 rows and 86 countries, not 701. Known before estimation.
+AI SUM. Years t-4 to t. Years before 2009 are not in the table and count as zero. Countries and years without an entry count as zero (Table 1 prints a minimum of 0).
+CUTS. None in the main version, because the paper states none. Table 1 shows signs of a cut near the 1st and 99th percentiles in incomes and controls: a variant.
+
+MATCH RULE. The coefficient has one printed digit, so three things must all hold: (a) it rounds to 0.0005; (b) its standard error rounds to 0.0002; (c) p is between 0.01 and 0.05, the two stars.
+  Reported beside it, not part of the rule: R-squared (to 0.98), countries (86), observations (701; fails already). The controls' coefficients are not printed.
+  Columns II to VII are computed the same way (dy1, dy5, dy10, dp1, dp5, dp10 of WIID), each with its pair; within 4 percent counts as agreement. They do not change the verdict on column I.
+
+VARIANTS (never replace the main version)
+ V1 AI sum over t-5 to t-1. V2 all controls and AI cut at the 1st and 99th percentiles of the sample; the Gini is not cut. V3 as V2 with 2010 to 2018, 701 rows. V4 2010 to 2018, no cut.
+ V5 Gini not interpolated. V6 gini_std. V7 World Bank edition of July 2022. V8 years 2013 to 2019, where the five-year sum is complete.
+ V3 and V4 give exactly 701 rows and 86 countries, but Table 1 prints foreign investment -11.68, which is Ireland 2019 in our data: the year 2019 seems to be in the authors' sample.
+
+TESTS THAT MUST FAIL THE RULE: T1 AI not divided by population. T2 Gini in levels instead of logs. T3 no country effects. T4 AI series given to other countries at random, 200 draws, seed 442: at most 10 percent may pass.
+
+SEEN OF THE RESULT: the printed Tables 1 to 3. Seen of the data: coverage, and means and ranges of each variable alone. The largest printed AI value, 65.01, is in neither window of our series, so
+the authors' AI series is not this one exactly. A miss is expected to be possible and will stand.
+
+Fri Dec 25 18:29:21 PST 2026
+ADDED after the first run (a miss: 0.000167, s.e. 0.000141). No choice changed. out/diagnostics.tsv is after the fact: without Israel; AI values above 65.01 set to 65.01 (the printed maximum of Table 1).
+
+Fri Dec 25 2026, second check:
+ADDED by the second checker. No choice changed. The reason given above for keeping 2019 (foreign investment -11.68 is Ireland 2019) is weak: the printed minimum of the top tenth's mean income, 7,631,
+is Cambodia 2009, outside the sample, so limits in Table 1 may come from the wider data of 2009 to 2020. The sample stays 2010 to 2019 because the text says so (pages 12 and 15, footnote 13).

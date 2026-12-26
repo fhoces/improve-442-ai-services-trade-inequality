@@ -1,0 +1,20 @@
+result	check	ours	paper or rule
+FAILED	main (a): coefficient, rounds to the printed	0.000167	0.0005
+FAILED	main (b): standard error, rounds to the printed	0.000141	0.0002
+FAILED	main (c): p value for two stars	0.2675	0.01 to 0.05
+passed	R-squared to two digits	0.9788	0.9806
+passed	countries	86	86
+FAILED	observations	744	701
+FAILED	column II, within 4 percent	-0.9640 (3.9882)	3.9219 (3.4269)
+FAILED	column III, within 4 percent	11.0531 (2.5041)	26.6876 (7.3494)
+FAILED	column IV, within 4 percent	65.1912 (26.5758)	95.9699 (19.1851)
+FAILED	column V, within 4 percent	-0.0011 (0.0008)	-0.0032 (0.0011)
+FAILED	column VI, within 4 percent	-0.0002 (0.0005)	-0.0014 (0.0005)
+FAILED	column VII, within 4 percent	0.0026 (0.0033)	0.0075 (0.004)
+passed	smallest and largest Gini	15.16 72.88	15.16 72.88
+FAILED	mean and s.d. of AI per head, within 4 percent	5.96 21.15	5.10 13.67
+passed	T1 AI not per head: must not pass the rule	1.05e-12 (1.51e-13)	rule not met
+passed	T2 Gini in levels: must not pass the rule	0.00497 (0.0048)	rule not met
+passed	T3 no country effects: must not pass the rule	0.000693 (0.000134)	rule not met
+passed	T4 AI given to other countries at random: share that passes	0.005	at most 0.10
+MAIN NUMBER: miss

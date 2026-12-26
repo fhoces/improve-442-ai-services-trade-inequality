@@ -1,0 +1,8 @@
+column	outcome	coefficient	se	place
+I	lgini	0.0005	0.0002	Table 2, page 16
+II	dy1	3.9219	3.4269	Table 2, page 16
+III	dy5	26.6876	7.3494	Table 2, page 16
+IV	dy10	95.9699	19.1851	Table 2, page 16
+V	dp1	-0.0032	0.0011	Table 2, page 16
+VI	dp5	-0.0014	0.0005	Table 2, page 16
+VII	dp10	0.0075	0.0040	Table 2, page 16

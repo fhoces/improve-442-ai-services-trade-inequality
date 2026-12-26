@@ -1,0 +1,4 @@
+after_the_fact	coefficient	se	p	r2	rows	countries	ai_mean	ai_sd
+without Israel	0.000471276	0.000135173	0.00686835	0.979305	735	85	5.03086	16.58
+AI per head capped at 65.01, the largest value of Table 1	0.000527596	0.000200555	0.0273281	0.978935	744	86	4.75252	12.2634
+the same cap, years 2010 to 2018	0.000306162	0.000120348	0.0344968	0.981109	701	86	4.04605	11.0971

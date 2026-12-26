@@ -1,0 +1,14 @@
+variable	series	printed_mean	printed_sd	mean_2010_2019	sd_2010_2019	mean_2010_2018	sd_2010_2018
+gini	Gini index	37.5	8.56	37.378	8.6602	37.574	8.7307
+dy1	Mean income, 1st decile	7457	6283	7511.2	6448.7	7317.1	6367.9
+dy5	Mean income, 5th decile	21915	16216	21840	16411	21307	16227
+dy10	Mean income, 10th decile	75624	47234	75313	48669	73894	48066
+dp1	Income share, 1st decile	2.34	0.86	2.379	0.93732	2.3669	0.94286
+dp5	Income share, 5th decile	7.28	1.07	7.2898	1.0839	7.2641	1.095
+dp10	Income share, 10th decile	29.05	6.7	28.997	6.8506	29.16	6.927
+ai	AI investment per head	5.1	13.67	5.9623	21.152	5.0128	19.203
+to	Trade openness	97.07	66.31	97.039	66.328	96.287	66.077
+cg	Government consumption share	0.19	0.06	0.19077	0.057965	0.19003	0.058205
+ed	Education index	0.76	0.13	0.76705	0.13216	0.76303	0.13332
+cr	Bank credit	70.46	44.56	71.092	46.173	71.049	46.56
+fdi	Foreign direct investment	5.98	12.77	6.5516	19.548	6.6123	19.633
