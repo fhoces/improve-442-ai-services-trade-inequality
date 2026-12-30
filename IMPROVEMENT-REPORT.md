@@ -5,8 +5,8 @@
 | Study | Artificial intelligence, services globalisation and income inequality |
 | Authors | Giulio Cornelli, Jon Frost and Saurabh Mishra, 2023 |
 | Version used | BIS Working Papers No 1135, October 2023, https://www.bis.org/publ/work1135.htm |
-| Census score before | 4 of 7: code not published |
-| Census score after | 5 of 7: the full chain runs from public files, and the main number does not come out; mark "our code; a miss" |
+| Census score before | 3 of 6: code not published |
+| Census score after | 4 of 6: the full chain runs from public files, and the main number does not come out; mark "our code; a miss" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 5.32 dollars at API list prices: 1.03 for the searches, the code and its checks and 4.29 for the second check and this repository |
